@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>MQS_Scheduler</RootNamespace>
+    <AssemblyName>MQS_Scheduler</AssemblyName>
+  </PropertyGroup>
+
+</Project>
